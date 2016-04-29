@@ -2,10 +2,21 @@ Welcome to the **JSP-ServletTutorial** wiki!
 
 # Understanding Servlet
 
+* Servlet extends HttpServlet class from javax.http.HttpServlet
+* Whenever client request from browser, it has URL and make request. 
+* Tomcat gets the request and creates HttpServletRequest(request) & HttpServletResponse(response) object. Based on the URL it identifies which web application to call & which servlet need to run & hands over the request & response object.
+* HttpServletRequest - contains the details about the request what browser made. It could have query parameter or post.
+* HttpServletResponse - contains the response from servlet and Tomcat renders the HTML content to browser.
+* Understanding the URL : `http://localhost:8080/SimpleServletProj/SimpleServletPath`
+```
+http://localhost:8080 --  Define Tomcat instance
+http://localhost:8080/SimpleServletProj - SimpleServletProj is a context root
+http://localhost:8080/SimpleServletProj/SimpleServletPath - SimpleServletPath is path or url pattern
+```
 
 # Servlet Xml Configuration
 
-**web.xml** - called `deployment descriptor`, is a xml file which contains information about servlet configuration information.
+**web.xml** -- called `deployment descriptor`, is a xml file which contains information about servlet configuration information.
 ```
 <web-app>
      <servlet>
