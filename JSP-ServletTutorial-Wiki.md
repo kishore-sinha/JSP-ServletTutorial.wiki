@@ -40,4 +40,11 @@ userName & userId are parameter which are passed through URL.
 * When submit the html <form> it goes as POST and request parameter goes as part of request body.
 * `doPost()` method gets called of servlet class.
 
+# Understanding GET & POST
+* GET - All the request parameter goes as part of URL which gets appended in the URL and goes as query parameter.
+* POST - Request goes as part of request body.
+
+* GET - When we refresh the browser, it execute the servlet again & again and renders the same result.
+* POST - When we refresh the browser, browser prompts for user confirmation, and mention the same action will be repeated.
+
 
