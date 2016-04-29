@@ -31,9 +31,13 @@ http://localhost:8080/SimpleServletProj/SimpleServletPath -- SimpleServletPath i
 ```
 # Passing Parameter in Request
 * We can pass parameter by appending name & value in URL. This can be accessed through request getParameter() method.
-* This is sent as `GET` method.
+* This is sent as `GET` method. `doGet()` method will be called of servlet.
 ```
 http://localhost:8080/SimpleServletProj/SimpleServletPath?userName=Kishore&userId=4
 userName & userId are parameter which are passed through URL.
 ```
 * Another way to send parameter is through `POST` method.
+* When submit the html <form> it goes as POST and request parameter goes as part of request body.
+* `doPost()` method gets called of servlet class.
+
+
