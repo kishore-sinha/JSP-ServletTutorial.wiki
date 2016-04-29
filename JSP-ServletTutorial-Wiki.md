@@ -29,3 +29,11 @@ http://localhost:8080/SimpleServletProj/SimpleServletPath -- SimpleServletPath i
      </servlet-mapping>
 </web-app>
 ```
+# Passing Parameter in Request
+* We can pass parameter by appending name & value in URL. This can be accessed through request getParameter() method.
+* This is sent as `GET` method.
+```
+http://localhost:8080/SimpleServletProj/SimpleServletPath?userName=Kishore&userId=4
+userName & userId are parameter which are passed through URL.
+```
+* Another way to send parameter is through `POST` method.
