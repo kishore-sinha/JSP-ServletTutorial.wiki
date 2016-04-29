@@ -2,7 +2,7 @@ Welcome to the **JSP-ServletTutorial** wiki!
 
 # Understanding Servlet
 
-* Servlet extends HttpServlet class from `javax.http.HttpServlet`.
+* Servlet extends HttpServlet class from `javax.servlet.http.HttpServlet`.
 * Whenever client request from browser, it has URL and make request. 
 * Tomcat gets the request and creates `HttpServletRequest`(request) & `HttpServletResponse`(response) object. Based on the URL it identifies which web application to call & which servlet need to run & hands over the request & response object.
 * HttpServletRequest - contains the details about the request what browser made. It could have query parameter or post.
