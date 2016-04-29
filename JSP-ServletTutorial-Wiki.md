@@ -47,4 +47,14 @@ userName & userId are parameter which are passed through URL.
 * GET - When we refresh the browser, it execute the servlet again & again and renders the same result.
 * POST - When we refresh the browser, browser prompts for user confirmation, and mention the same action will be repeated.
 
+# Scope
+* Request - 
+* Session - There will be different session per user or per browser.
+          - HttpSession is accessed though request object using `request.getSession()` method. 
+* Context - There will be only one object of context per web application. Accessible across entire application, Shared              
+            across servlets & users. Like Initialization code or DB Connection.
+          - ServletContext is accessed though request object using `request.getServletContext()` method.
 
+* All these objects are provided by Tomcat.
+* Request/Response objects are created for every access or request by Tomcat.
+* 
