@@ -58,3 +58,10 @@ userName & userId are parameter which are passed through URL.
 * All these objects are provided by Tomcat.
 * Request/Response objects are created for every access or request by Tomcat.
 * 
+
+# Understanding init, service & servletConfig
+* Before calling doGet() or doPost() method, init() & service() method is called by the Tomcat.
+
+**init()** - 
+
+**Service()** - 
