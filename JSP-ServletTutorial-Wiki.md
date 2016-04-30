@@ -61,7 +61,19 @@ userName & userId are parameter which are passed through URL.
 
 # Understanding init, service & servletConfig
 * Before calling doGet() or doPost() method, init() & service() method is called by the Tomcat.
+* init() & service() defined in GenericServlet class.
 
-**init()** - 
+**init()** 
+* This is called only once when servlet is initialized and object is created. 
+* It takes servletConfig as parameter.
+* It also called init() without any method argument at the end.
 
-**Service()** - 
+**service()**
+* Its abstract method defined in GenericServlet and implementation is provided in HttpServlet class. 
+* It type cast the ServletRequest to HttpServletRequest and ServletResponse to HttpServletResponse and then calls the another service() which takes HttpServletRequest & HttpServletResponse as parameter.
+* This method will actually decide which HTTP method to call either doGet() or doPost() etc.
+* This is called for every request or access. 
+
+**servletConfig**
+
+# Understanding JSP
