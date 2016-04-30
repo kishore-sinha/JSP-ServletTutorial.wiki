@@ -17,7 +17,7 @@ http://localhost:8080/SimpleServletProj/SimpleServletPath -- SimpleServletPath i
 # Servlet Xml Configuration
 
 **web.xml** -- called `deployment descriptor`, is a xml file which contains information about servlet configuration information.
-```
+<
 <web-app>
      <servlet>
            <servlet-name>SimpleServlet</servlet-name>
@@ -28,7 +28,7 @@ http://localhost:8080/SimpleServletProj/SimpleServletPath -- SimpleServletPath i
            <url-pattern>/SimpleServletPath</url-pattern>
      </servlet-mapping>
 </web-app>
-```
+>
 # Passing Parameter in Request
 * We can pass parameter by appending name & value in URL. This can be accessed through request getParameter() method.
 * This is sent as `GET` method. `doGet()` method will be called of servlet.
