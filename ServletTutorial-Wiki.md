@@ -1,4 +1,4 @@
-Welcome to the **JSP-ServletTutorial** wiki!
+Welcome to the **ServletTutorial** wiki!
 
 # Understanding Servlet
 
@@ -76,4 +76,3 @@ userName & userId are parameter which are passed through URL.
 
 **servletConfig**
 
-# Understanding JSP
